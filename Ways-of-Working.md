@@ -1,4 +1,4 @@
-Team Members:
+# Team Members:
 
 Stephen Tyrrell – System Architecture, Security Scanning, PR process configuration
 
@@ -12,7 +12,7 @@ Christian Magalhaes – Swagger Implementation, Incident Management Documentatio
 
 Patrick Griffin – Unit Testing
 
-Communication Channels:
+# Communication Channels:
 
 Slack: Primary daily communication for immediate updates and issue resolution.
 
@@ -22,7 +22,7 @@ GitHub: Collaboration on code, reviews, and version control.
 
 Jira: Task tracking, backlog management, and sprint planning.
 
-Meeting Cadence:
+# Meeting Cadence:
 
 Sprint Duration: Three-week cycles
 
@@ -32,7 +32,7 @@ Stand-ups: Weekly stand-ups to maintain synchronization, discuss progress, and u
 
 Sprint Review & Retrospective: End-of-sprint reviews to demonstrate progress and gather feedback; retrospectives to discuss improvements.
 
-Agile Practices:
+# Agile Practices:
 
 Scrum Framework: Utilized for iterative delivery, allowing responsiveness to stakeholder feedback and continuous improvement.
 
